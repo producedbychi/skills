@@ -65,7 +65,7 @@ Complete this step when the draft can state the actual offer without implying un
 
 ## 4. Write for understanding
 
-When drafting or revising copy, read [natural copy](references/natural-copy.md) for message priority, distinct supporting detail, brand expression, and optional headline techniques. Apply it during this step and the existing interpretation check. It requires no separately installed skill or additional review workflow.
+When drafting or revising copy, read [natural copy](references/natural-copy.md) for message priority, distinct supporting detail, UI copy in context, brand expression, and optional headline techniques. Apply it during this step and the existing interpretation check. It requires no separately installed skill or additional review workflow.
 
 Choose the main buyer-relevant point this artifact should communicate and the action it should support. Explain unfamiliar terms where they are needed. Preserve technical terms that carry useful precision for this audience. Support complex concepts with a short example or visual suggestion when words alone leave the relationship unclear.
 

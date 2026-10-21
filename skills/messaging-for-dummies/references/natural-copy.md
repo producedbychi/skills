@@ -14,6 +14,10 @@ Give each headline, supporting sentence, and action a distinct job. After the le
 
 Research on concrete language in customer-service interactions supports attending to the customer's specific concern. Its findings are not a universal ad-conversion forecast. This skill applies specificity as an editorial principle. [Packard and Berger, Journal of Consumer Research](https://academic.oup.com/jcr/article/47/5/787/5873524).
 
+## Make UI copy earn its place
+
+Evaluate supporting copy alongside the surrounding interface, including visible labels and accessible cues. Keep text that contributes useful information or explains a non-obvious interaction. Leave unnecessary copy slots empty. Preserve necessary warnings and deliberate brand expression that communicates the idea. When the surrounding interface is unavailable, flag possible redundancy for a context check.
+
 ## Choose words for their meaning
 
 Use everyday words when they convey the same meaning as a longer alternative. Replace "utilize" with "use" and "in order to" with "to." Examine vague uses of "leverage," "empower," "seamless," and "elevate" for a more specific statement. Choose replacements because they clarify the message, not because a word appears on a blacklist.
