@@ -14,9 +14,9 @@ Give each headline, supporting sentence, and action a distinct job. After the le
 
 Research on concrete language in customer-service interactions supports attending to the customer's specific concern. Its findings are not a universal ad-conversion forecast. This skill applies specificity as an editorial principle. [Packard and Berger, Journal of Consumer Research](https://academic.oup.com/jcr/article/47/5/787/5873524).
 
-## Make UI copy earn its place
+## Add meaning beyond what is shown
 
-Evaluate supporting copy alongside the surrounding interface, including visible labels and accessible cues. Keep text that contributes useful information or explains a non-obvious interaction. Leave unnecessary copy slots empty. Preserve necessary warnings and deliberate brand expression that communicates the idea. When the surrounding interface is unavailable, flag possible redundancy for a context check.
+Across formats, evaluate copy against the complete asset, including visuals and adjacent text. Keep wording that adds information, explains why something matters, or contributes a meaningful creative effect. Redundant meta copy only announces the content, describes its presentation, or restates what is already apparent. Remove it and leave the space empty when nothing useful is missing. Preserve necessary guidance, warnings, qualifications, and accessibility information. When the surrounding material is unavailable, flag possible redundancy for a context check.
 
 ## Choose words for their meaning
 
