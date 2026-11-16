@@ -6,6 +6,10 @@ An AV script aligns exactly what the viewer sees with what they hear, beat by be
 
 Read the brief and treatment when available. Identify the deliverable, target audience, intended runtime, placement, core message, required claims, call to action, and any approved voice or dialogue. If no treatment exists, write from the supplied concept and mark creative choices `proposed`. Ask about a missing decision only if it would change the message or structure. Otherwise draft with a visible assumption.
 
+When the story needs development, the body loses progression after its opening, or the user requests a storytelling or retention pass, use the available `video-storytelling` skill. Pass the brief or treatment, approved facts and wording, viewing context, assets, runtime, and requested AV output. Apply its story decisions within this mode's format and timing checks, then return to the breakdown or other requested stages. Use the existing script directly for an administrative or formatting-only task.
+
+Pre-pro kit remains usable without that optional skill. If it is unavailable, connect the opening promise to a payoff and make each beat develop useful information, action, or experience within the approved direction.
+
 Header: deliverable and version, status, source direction, target runtime or `TBD`, audience/channel, and the decision or approval requested. Use a two-column table. Keep action, picture source or capture need, on-screen text, and graphics in **Video**; keep exact dialogue or voiceover, natural sound, music, and silence in **Audio**. Put a stable beat ID and estimated duration or time range at the start of each Video cell. If the runtime is unknown, use beat order and mark timing provisional rather than inventing a length. Do not mistake a storyboard or visual description for an AV script.
 
 | Video | Audio |
