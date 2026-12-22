@@ -39,6 +39,7 @@ See the [Skills CLI documentation](https://github.com/vercel-labs/skills) for pr
 | Design static ads for a product or service | [Ad image generator](skills/ad-image-generator/SKILL.md) | Ad images adapted to your brand, campaign, and placement, with a visual direction and clarity checks. |
 | Explain your offer and rewrite confusing marketing copy | [Messaging for dummies](skills/messaging-for-dummies/SKILL.md) | Buyer-relevant messaging that preserves your brand voice, clarifies the offer, and removes generic AI writing patterns. |
 | Turn a video brief into an AI video generation prompt | [Seedance video director](skills/seedance-video-director/SKILL.md) | A Seedance 2.0 prompt with camera direction, lighting, continuity, and scene instructions. |
+| Build a simple app screen or clean up a busy one | [Less UI](skills/less-ui/SKILL.md) | Product screens that show only what the user acts on, checked for common signs of AI-generated UI. Based on [a post by @gwevans6](https://x.com/gwevans6/status/2135441238375489556). |
 
 ## How to use these AI skills
 
