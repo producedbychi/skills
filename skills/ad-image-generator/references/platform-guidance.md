@@ -1,33 +1,54 @@
-# Platform fit for static ad images
+# Platform guidance for static ads
 
-Use only the section for the requested placement. These notes describe the creative role of the image, not a permanent specification sheet. Check current official dimensions, safe areas, file limits, and policies before calling an export ready.
-
-When supplying platform copy, check each field's role and character limit as well as the image specifications. Preserve approved wording in a field that fits, or label a shorter adaptation as proposed. A custom phrase such as "Plan your explainer" is ad copy, not automatically an available native CTA button. Use the platform's supported button choices for the chosen objective and keep custom language in the image or copy. Native buttons sit outside the image; do not reserve an empty in-image button box for them.
+Read only the requested placement's section. Specs below date from November 2026; when the user reports a platform rejecting a file, take the current spec from that platform's help pages. In-image action text is ad copy; the platform's native button sits outside the image.
 
 ## Meta: Facebook and Instagram
 
-Feed image ads can carry a finished visual idea, including short text when it makes the message clearer. Design at phone size, keep the focal point obvious, and make an intentional crop for each requested placement. Stories and Reels need different framing and safe-area checks from Feed. Meta may expand or adjust assets, so inspect the actual preview. The [Meta Blueprint creative lessons](https://www.facebookblueprint.com/student/collection/284227/path/240405) cover mobile-first creative, while [Meta's Reels guidance](https://www.facebook.com/business/ads/facebook-instagram-reels-ads) documents its placement tools. Reels test results favoring vertical video over a still image do not prove that video wins in Feed or for every service business.
+- **Sizes:** Feed 4:5 at 1440x1800. Stories and Reels 9:16 at 1440x2560. Square 1:1 at 1440x1440.
+- **Safe zone for 9:16:** keep text, logos, and key subjects out of the top 14%, the bottom 35%, and 6% on each side. The interface covers those bands, and the scene still runs through them. Stories cover less of the bottom than Reels; check both previews.
+- **1:1 crops:** placements that crop a 4:5 image to square trim the top and bottom 10%. Keep words and the subject out of those bands, or export a 1:1 layout from the same plate when they cannot fit.
+- **Text:** Meta retired its 20% text rule in 2020.
+- **Advantage+ creative enhancements** can expand, crop, brighten, add overlays or music, and generate backgrounds after upload. For designed statics with exact text, packaging, or a precise crop, tell the user to turn these off in the ad or account settings and to check the preview.
+
+Sources: [Meta image specs](https://www.facebook.com/business/ads-guide/update/image) · [Stories specs](https://www.facebook.com/business/ads-guide/update/image/instagram-story)
 
 ## Google: image asset or finished display ad?
 
-Ask which Google ad format will use the image. In responsive Display, Demand Gen, Performance Max, and Search image assets, Google combines the image with separate headlines, descriptions, logos, and buttons. Make the business, product, or service the image's subject. Supply distinct relevant images and useful crops. For responsive Display, Google specifically advises against baked-on text or logos, fake buttons, collages, and heavy digital composites because the platform may repeat or crop those elements. Keep text and logo in their separate asset fields when that format provides them. [Responsive Display guide](https://support.google.com/google-ads/answer/9823397?hl=en) · [Demand Gen image ads](https://support.google.com/google-ads/answer/17140672?hl=en) · [Performance Max image guidance](https://support.google.com/google-ads/answer/14530211?hl=en)
+Ask which format will use the image.
 
-An uploaded, fixed-layout display ad is different: the file is the complete ad, so text and brand treatment can belong inside it. Follow that format's specifications and inspect the final size. Do not apply the responsive-asset advice as a blanket ban on text. [Google uploaded display formats](https://support.google.com/google-ads/answer/1722096?hl=en)
+**Responsive Display, Demand Gen, and Performance Max** combine the image with separate headlines, descriptions, logos, and buttons. Make the business, product, or service the subject and keep the image free of headline text, logos, and drawn buttons; Google may repeat or crop them. Supply distinct images in each ratio Google asks for. Demand Gen uses 1.91:1, 1:1, 4:5, and 9:16, at least three per ratio. Image enhancements and adaptive layouts are on by default and can add text or reshape the image, so keep the subject centered and review the previews. Prefer different photos over several crops of one photo when the assets allow.
 
-For responsive Display, Google's current guide distinguishes short headlines of up to 30 characters and a long headline of up to 90. Count spaces and punctuation. For example, "An evening ritual, made with care." has 33 characters and belongs in the long headline field. A proposed short adaptation is "Your evening tea ritual". Recheck these limits when delivering copy. Text printed on a real product label is part of the product photo; it is different from adding a headline or logo overlay. [Create a responsive display ad](https://support.google.com/google-ads/answer/7005917/create-a-responsive-display-ad)
+| Asset | Recommended | Minimum | File |
+| --- | --- | --- | --- |
+| Landscape image 1.91:1 | 1200x628 | 600x314 | JPG or PNG, 5 MB |
+| Square image 1:1 | 1200x1200 | 300x300 | JPG or PNG, 5 MB |
+| Portrait image 4:5 (Demand Gen) | 960x1200 | 480x600 | JPG or PNG, 5 MB |
+| Vertical image 9:16 (Demand Gen) | 1080x1920 | 600x1067 | JPG or PNG, 5 MB |
+| Square logo | 1200x1200 | 128x128 (144x144 for Demand Gen) | JPG or PNG |
+| Landscape logo 4:1 | 1200x300 | 512x128 | JPG or PNG |
+
+The image and logo sizes come from Google's help pages, November 2026.
+
+**Uploaded display ads** are complete files, so headline, logo, and a drawn button belong inside. Common sizes are 300x250, 336x280, 728x90, 970x90, 160x600, 300x600, and 320x50, as JPG, PNG, or static GIF up to 150 KB. Add a thin border to light-background ads.
+
+Sources: [Responsive Display guide](https://support.google.com/google-ads/answer/9823397?hl=en) · [Responsive display specs](https://support.google.com/google-ads/answer/7005917) · [Demand Gen image specs](https://support.google.com/google-ads/answer/13704860) · [Uploaded display formats](https://support.google.com/google-ads/answer/1722096?hl=en)
 
 ## LinkedIn
 
-Single Image Ads appear in a professional feed. Make the offer relevant to the buyer's work and give the image a concrete job: show a person in context, a useful insight, an actual work artifact, or credible proof. Keep the visual legible on mobile, let the platform headline and CTA do work when appropriate, and inspect the complete ad preview. LinkedIn recommends distinct creative variants, not just small cosmetic changes. [Single Image Ad specifications](https://business.linkedin.com/advertise/ads/sponsored-content/single-image-ads-specs) · [Sponsored Content guidance](https://business.linkedin.com/advertise/ads/best-practices/sponsored-content-tips)
+Single image ads compete in a work feed. The strongest show customer logos, a metric, or a testimonial snippet the brand can back up, or a person in a real work context. Cluttered dashboard screenshots do poorly. Let the platform headline and CTA carry their share.
+
+- **Sizes:** square 1:1 at 1200x1200, landscape 1.91:1 at 1200x628, and vertical 4:5 at 720x900, which shows on mobile only; JPG or PNG up to 5 MB. Square works everywhere; 4:5 takes more of the mobile feed. Confirm sizes in Campaign Manager.
+- **Copy fields:** introductory text shows about 150 characters before truncating, and headlines up to about 70 characters.
+- **Legibility:** LinkedIn shows the image at about phone width on mobile and smaller on desktop, so apply the legibility floor in [typesetting](typesetting.md) to the canvas width. [Single image specs](https://business.linkedin.com/advertise/ads/sponsored-content/single-image-ads-specs) · [ZenABM benchmark](https://zenabm.com/blog/linkedin-single-image-ads-benchmarks)
 
 ## Pinterest
 
-Pinterest users discover and save ideas. Make the image useful or aspirational in a way tied to the offer. For a product, keep the real item prominent in a believable setting; the lifestyle scene should clarify its use, not bury it. For a service, show the result, process, place, or plan rather than generic corporate imagery. Pinterest recommends a vertical 2:3 standard image, visible branding, concise copy, and a clear action. Check the live specification before export. [Pinterest creative guidance](https://business.pinterest.com/en-gb/creative-best-practices/)
+People save ideas. Make the image useful or aspirational and tied to the offer, with the product prominent in a believable setting or the service's result, place, or plan. Use a vertical 2:3 image with visible branding and concise copy. [Pinterest creative guidance](https://business.pinterest.com/en-gb/creative-best-practices/)
 
 ## TikTok image ads
 
-TikTok supports image ads, including carousel-style photo stories. If the user chooses this placement, make a native-feeling sequence with each image contributing a new beat. Do not stretch a single poster into a carousel. The platform reports gains for campaigns mixing image and video, not proof that still images alone outperform video. [TikTok Image Ads guide](https://ads.tiktok.com/business/en/blog/tiktok-image-ads-visual-marketing-guide)
+Image ads and photo carousels should feel native, with each image adding a new beat. [TikTok Image Ads guide](https://ads.tiktok.com/business/en/blog/tiktok-image-ads-visual-marketing-guide)
 
-## If the platform is unspecified
+## Placement unspecified
 
-Make one mobile social-feed concept and label the placement provisional. Ask which platform only if the answer would change the asset's role, such as a finished Meta image versus a Google responsive image asset. Do not claim a file is upload-ready for every platform based on one crop.
+Make 4:5 mobile feed concepts and label the placement provisional. Ask only when the answer changes the image's role, such as a finished Meta ad versus a Google image asset.
